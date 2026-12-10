@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Replace linkerd annotation in `namespaceConfig.annotation` with generic example.
+- Update sigs.k8s.io/controller-tools to v0.23.0 (giantswarm/apiextensions-application#272)
 
 ## [0.6.2] - 2024-04-23
 
